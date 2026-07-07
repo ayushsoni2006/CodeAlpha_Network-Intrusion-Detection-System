@@ -1,0 +1,336 @@
+{
+  "generated_at": "2026-07-05T18:19:28.428960+00:00",
+  "current": {
+    "packets_per_sec": 0,
+    "kbps": 0.0
+  },
+  "session_totals": {
+    "packets": 267,
+    "bytes": 60889
+  },
+  "throughput_history": [
+    {
+      "t": 1783275563,
+      "packets": 0,
+      "kbps": 0.0
+    },
+    {
+      "t": 1783275564,
+      "packets": 267,
+      "kbps": 487.11
+    },
+    {
+      "t": 1783275565,
+      "packets": 0,
+      "kbps": 0.0
+    },
+    {
+      "t": 1783275566,
+      "packets": 0,
+      "kbps": 0.0
+    },
+    {
+      "t": 1783275567,
+      "packets": 0,
+      "kbps": 0.0
+    }
+  ],
+  "ports": {
+    "active": [
+      {
+        "port": 80,
+        "count": 115,
+        "protocol": "TCP"
+      },
+      {
+        "port": 443,
+        "count": 40,
+        "protocol": "TCP"
+      },
+      {
+        "port": 22,
+        "count": 15,
+        "protocol": "TCP"
+      },
+      {
+        "port": 3306,
+        "count": 10,
+        "protocol": "TCP"
+      },
+      {
+        "port": 445,
+        "count": 9,
+        "protocol": "TCP"
+      },
+      {
+        "port": 3389,
+        "count": 9,
+        "protocol": "TCP"
+      },
+      {
+        "port": 53,
+        "count": 9,
+        "protocol": "TCP"
+      },
+      {
+        "port": 25,
+        "count": 9,
+        "protocol": "TCP"
+      },
+      {
+        "port": 8080,
+        "count": 6,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1000,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1001,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1002,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1003,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1004,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1005,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1006,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1007,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1008,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1009,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1010,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1011,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1012,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1013,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1014,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1015,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1016,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1017,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1018,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1019,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1020,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1021,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1022,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1023,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 1024,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2000,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2001,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2002,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2003,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2004,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2005,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2006,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2007,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2008,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2009,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2010,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2011,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2012,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2013,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2014,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2015,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2016,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2017,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2018,
+        "count": 1,
+        "protocol": "TCP"
+      },
+      {
+        "port": 2019,
+        "count": 1,
+        "protocol": "TCP"
+      }
+    ],
+    "scanned": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020
+    ],
+    "window_seconds": 30
+  }
+}

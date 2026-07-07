@@ -1,0 +1,56 @@
+[
+  {
+    "alert_id": "91a52a44-3eab-47ad-b9b0-3c1b21dbd366",
+    "timestamp": "2026-07-05T18:19:24.921744+00:00",
+    "rule": "SYN Flood (DoS)",
+    "severity": "High",
+    "src_ip": "10.0.0.5",
+    "dst_ip": "10.0.0.10",
+    "detail": "101 SYN packets in 5s (threshold 100)"
+  },
+  {
+    "alert_id": "467463ad-c918-4307-8086-b9d7c714d83d",
+    "timestamp": "2026-07-05T18:19:24.922551+00:00",
+    "rule": "Port Scan (Reconnaissance)",
+    "severity": "Medium",
+    "src_ip": "10.0.0.9",
+    "dst_ip": "10.0.0.20",
+    "detail": "21 distinct ports in 10s (threshold 20)"
+  },
+  {
+    "alert_id": "09dc3191-8e3e-4be5-baa5-03b71f4d424d",
+    "timestamp": "2026-07-05T18:19:24.923275+00:00",
+    "rule": "OS Fingerprinting / Stealth Scan",
+    "severity": "Medium",
+    "src_ip": "172.16.0.7",
+    "dst_ip": "10.0.0.30",
+    "detail": "16 stealth probes (NULL flags) in 10s (threshold 15)"
+  },
+  {
+    "alert_id": "40597af8-8f82-4bdd-8821-e0fcc9f7731b",
+    "timestamp": "2026-07-05T18:19:24.923887+00:00",
+    "rule": "Distributed Denial of Service (DDoS)",
+    "severity": "High",
+    "src_ip": "multiple",
+    "dst_ip": "10.0.0.99",
+    "detail": "31 distinct source IPs SYN-flooding 10.0.0.99 in 5s"
+  },
+  {
+    "alert_id": "695d1d5e-17d5-47a5-b986-91735b9f560f",
+    "timestamp": "2026-07-05T18:19:24.924296+00:00",
+    "rule": "Malicious Payload (Injection/XSS)",
+    "severity": "High",
+    "src_ip": "10.0.0.99",
+    "dst_ip": "10.0.0.50",
+    "detail": "Matched signature: 'UNION SELECT'"
+  },
+  {
+    "alert_id": "164747aa-0b56-47c5-965b-455543e6a9de",
+    "timestamp": "2026-07-05T18:19:24.924605+00:00",
+    "rule": "Malicious Payload (Injection/XSS)",
+    "severity": "High",
+    "src_ip": "10.0.0.98",
+    "dst_ip": "10.0.0.51",
+    "detail": "Matched signature: '<script>'"
+  }
+]

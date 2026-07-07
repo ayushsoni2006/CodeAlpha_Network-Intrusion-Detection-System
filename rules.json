@@ -1,0 +1,80 @@
+{
+  "syn_flood": {
+    "enabled": true,
+    "rule_name": "SYN Flood (DoS)",
+    "description": "Single source IP sends an abnormal number of TCP SYN-only packets to a destination within a short window.",
+    "threshold": 100,
+    "window_seconds": 5,
+    "severity": "High"
+  },
+  "port_scan": {
+    "enabled": true,
+    "rule_name": "Port Scan (Reconnaissance)",
+    "description": "Single source IP contacts an abnormal number of distinct destination ports within a short window.",
+    "distinct_port_threshold": 20,
+    "window_seconds": 10,
+    "severity": "Medium"
+  },
+  "os_fingerprint_scan": {
+    "enabled": true,
+    "rule_name": "OS Fingerprinting / Stealth Scan",
+    "description": "Detects Nmap-style stealth probes (NULL, FIN-only, or XMAS TCP flag combinations) commonly used for OS fingerprinting and firewall/IDS evasion, since legitimate traffic never sends these flag patterns.",
+    "suspicious_flag_patterns": ["-", "FIN", "FIN|PSH|URG"],
+    "threshold": 15,
+    "window_seconds": 10,
+    "severity": "Medium"
+  },
+  "ddos_flood": {
+    "enabled": true,
+    "rule_name": "Distributed Denial of Service (DDoS)",
+    "description": "Detects a SYN flood against one destination originating from many distinct source IPs at once -- distinct from the single-source 'syn_flood' rule above, which catches a classic one-to-one DoS.",
+    "distinct_source_threshold": 30,
+    "window_seconds": 5,
+    "severity": "High",
+    "auto_block_top_n_sources": 5
+  },
+  "malicious_payload": {
+    "enabled": true,
+    "rule_name": "Malicious Payload (Injection/XSS)",
+    "description": "Packet payload contains a known malicious signature (SQLi, XSS, path traversal, shell injection, etc).",
+    "severity": "High",
+    "keywords": [
+      "UNION SELECT",
+      "' OR '1'='1",
+      "<script>",
+      "javascript:",
+      "onerror=",
+      "../../../etc/passwd",
+      "cmd.exe",
+      "/bin/sh",
+      "() { :;};",
+      "DROP TABLE",
+      "eval(base64_decode",
+      "wget http",
+      "nc -e"
+    ]
+  },
+  "anomaly_detection": {
+    "enabled": true,
+    "rule_name": "Anomalous Traffic Volume",
+    "description": "The second core NIDS methodology alongside signature matching above: rather than looking for a known pattern, this builds a rolling statistical baseline of packets/sec (mean + standard deviation) and flags a live reading as suspicious when it deviates from that baseline by more than deviation_zscore_threshold standard deviations. Catches novel/unknown-signature floods that the fixed-threshold rules above might miss or might not fire on yet.",
+    "baseline_window_seconds": 60,
+    "min_baseline_samples": 30,
+    "deviation_zscore_threshold": 3.0,
+    "cooldown_seconds": 30
+  },
+  "network_monitor": {
+    "_comment": "Powers the dashboard's live throughput graph and port activity map. Not a detection rule by itself.",
+    "throughput_history_seconds": 120,
+    "port_activity_window_seconds": 30,
+    "top_ports_displayed": 80,
+    "stats_write_interval_seconds": 1,
+    "scanned_port_retention_seconds": 120
+  },
+  "response": {
+    "auto_block_enabled": true,
+    "blocklist_file": "blocklist.txt",
+    "iptables_mock_mode": true,
+    "_comment": "iptables_mock_mode=true logs the exact command that WOULD be run instead of executing it. Set to false only in a controlled lab environment where you intend real enforcement."
+  }
+}
